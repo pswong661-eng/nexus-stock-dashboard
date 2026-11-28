@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-22T02:30:31+07:00",
+ "generated_at": "2026-11-29T02:30:35+07:00",
  "latest": {
-  "date": "2026-11-22",
-  "score": 60,
-  "label": "MODERATE",
+  "date": "2026-11-29",
+  "score": 47,
+  "label": "LOW",
   "components": [
    {
     "name": "Trend Extension",
@@ -14,19 +14,19 @@
    {
     "name": "Breadth",
     "block": "Euphoria",
-    "pts": 8,
+    "pts": 6,
     "max": 10
    },
    {
     "name": "Volatility",
     "block": "Stress",
-    "pts": 15,
+    "pts": 11,
     "max": 15
    },
    {
     "name": "Internals",
     "block": "Stress",
-    "pts": 8,
+    "pts": 9,
     "max": 10
    },
    {
@@ -44,13 +44,13 @@
    {
     "name": "Private Credit",
     "block": "Stress",
-    "pts": 6,
+    "pts": 5,
     "max": 15
    },
    {
     "name": "Fear Greed",
     "block": "Euphoria",
-    "pts": 10,
+    "pts": 3,
     "max": 10
    },
    {
@@ -64,11 +64,11 @@
  },
  "blocks": {
   "Euphoria": {
-   "pts": 22,
+   "pts": 13,
    "max": 45
   },
   "Stress": {
-   "pts": 32,
+   "pts": 28,
    "max": 55
   },
   "Structure": {
@@ -76,7 +76,7 @@
    "max": 10
   }
  },
- "wow_delta": 22,
+ "wow_delta": -13,
  "history": [
   {
    "date": "2026-08-18",
@@ -141,7 +141,11 @@
   {
    "date": "2026-11-22",
    "score": 60
+  },
+  {
+   "date": "2026-11-29",
+   "score": 47
   }
  ],
- "note_path": "Research/Bubble Dashboard/2026-11-22-bubble-fragility.md"
+ "note_path": "Research/Bubble Dashboard/2026-11-29-bubble-fragility.md"
 }
