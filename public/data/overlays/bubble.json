@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T02:30:35+07:00",
+ "generated_at": "2026-12-06T02:30:35+07:00",
  "latest": {
-  "date": "2026-11-29",
-  "score": 47,
+  "date": "2026-12-06",
+  "score": 46,
   "label": "LOW",
   "components": [
    {
@@ -20,25 +20,25 @@
    {
     "name": "Volatility",
     "block": "Stress",
-    "pts": 11,
+    "pts": 8,
     "max": 15
    },
    {
     "name": "Internals",
     "block": "Stress",
-    "pts": 9,
+    "pts": 8,
     "max": 10
    },
    {
     "name": "Minsky Echo",
     "block": "Euphoria",
-    "pts": 0,
+    "pts": 2,
     "max": 10
    },
    {
     "name": "Macro Funding",
     "block": "Stress",
-    "pts": 3,
+    "pts": 4,
     "max": 15
    },
    {
@@ -60,15 +60,17 @@
     "max": 10
    }
   ],
-  "flags": []
+  "flags": [
+   "Parabolic 20d movers (>15%): COHR"
+  ]
  },
  "blocks": {
   "Euphoria": {
-   "pts": 13,
+   "pts": 15,
    "max": 45
   },
   "Stress": {
-   "pts": 28,
+   "pts": 25,
    "max": 55
   },
   "Structure": {
@@ -76,7 +78,7 @@
    "max": 10
   }
  },
- "wow_delta": -13,
+ "wow_delta": -1,
  "history": [
   {
    "date": "2026-08-18",
@@ -145,7 +147,11 @@
   {
    "date": "2026-11-29",
    "score": 47
+  },
+  {
+   "date": "2026-12-06",
+   "score": 46
   }
  ],
- "note_path": "Research/Bubble Dashboard/2026-11-29-bubble-fragility.md"
+ "note_path": "Research/Bubble Dashboard/2026-12-06-bubble-fragility.md"
 }
