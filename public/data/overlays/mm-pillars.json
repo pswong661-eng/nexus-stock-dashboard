@@ -1,494 +1,506 @@
 {
  "AAOI": {
   "jane": {
-   "calls": 205823872,
-   "puts": 421944864,
-   "shares": 83496605
+   "calls": 181209056,
+   "puts": 323885380,
+   "shares": 1573369
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $628M (C $206M/P $422M) \u00b7 SIG $799M (C $395M/P $404M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $505M (C $181M/P $324M) \u00b7 SIG $633M (C $256M/P $377M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 394624160,
-   "puts": 404432352,
-   "shares": 96153766
+   "calls": 255912132,
+   "puts": 377436150,
+   "shares": 73219238
   },
   "source": "13F",
   "status": "dual"
  },
+ "AGLT": {
+  "jane": {
+   "calls": 0,
+   "puts": 0,
+   "shares": 0
+  },
+  "notes": "No 13F coverage yet (post-quarter listing/foreign) \u2014 human baseline. No MM book assumed.",
+  "pillars": [],
+  "sig": {
+   "calls": 0,
+   "puts": 0,
+   "shares": 0
+  },
+  "source": "baseline",
+  "status": "none"
+ },
  "AMD": {
   "jane": {
-   "calls": 14613430051,
-   "puts": 19842491416,
-   "shares": 944782730
+   "calls": 19531172112,
+   "puts": 30008418576,
+   "shares": 308431651
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $34.5B (C $14.6B/P $19.8B) \u00b7 SIG $29.0B (C $14.3B/P $14.7B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $49.5B (C $19.5B/P $30.0B) \u00b7 SIG $33.9B (C $16.0B/P $17.9B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 14307348572,
-   "puts": 14701670280,
-   "shares": 1107887154
+   "calls": 16001072208,
+   "puts": 17867857848,
+   "shares": 312392797
   },
   "source": "13F",
   "status": "dual"
  },
  "APH": {
   "jane": {
-   "calls": 270598304,
-   "puts": 280648544,
-   "shares": 15120146
+   "calls": 363307710,
+   "puts": 465614190,
+   "shares": 288709713
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $551M (C $271M/P $281M) \u00b7 SIG $537M (C $276M/P $262M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $829M (C $363M/P $466M) \u00b7 SIG $483M (C $306M/P $177M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 275817376,
-   "puts": 261535456,
-   "shares": 91849319
+   "calls": 305941560,
+   "puts": 177122730,
+   "shares": 27256634
   },
   "source": "13F",
   "status": "dual"
  },
  "ARM": {
   "jane": {
-   "calls": 1528834926,
-   "puts": 2510213772,
-   "shares": 29595958
+   "calls": 1663256686,
+   "puts": 2677182550,
+   "shares": 37090963
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.0B (C $1.5B/P $2.5B) \u00b7 SIG $6.2B (C $3.0B/P $3.2B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.3B (C $1.7B/P $2.7B) \u00b7 SIG $5.1B (C $2.6B/P $2.5B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 2994414564,
-   "puts": 3226374258,
-   "shares": 576928293
+   "calls": 2559348862,
+   "puts": 2527283500,
+   "shares": 343895649
   },
   "source": "13F",
   "status": "dual"
  },
  "ASML": {
   "jane": {
-   "calls": 927079040,
-   "puts": 2223398144,
-   "shares": 2755374
+   "calls": 1733587023,
+   "puts": 3172415337,
+   "shares": 146007920
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $3.2B (C $927M/P $2.2B) \u00b7 SIG $6.8B (C $3.1B/P $3.7B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.9B (C $1.7B/P $3.2B) \u00b7 SIG $6.7B (C $3.4B/P $3.3B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 3141524704,
-   "puts": 3654402336,
-   "shares": 324151396
+   "calls": 3350683665,
+   "puts": 3316986603,
+   "shares": 199356167
   },
   "source": "13F",
   "status": "dual"
  },
  "AXTI": {
   "jane": {
-   "calls": 61628400,
-   "puts": 81745928,
-   "shares": 254234448
+   "calls": 148944581,
+   "puts": 157397753,
+   "shares": 83583216
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $143M (C $62M/P $82M) \u00b7 SIG $344M (C $161M/P $183M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $306M (C $149M/P $157M) \u00b7 SIG $284M (C $166M/P $118M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 161199712,
-   "puts": 182679552,
-   "shares": 27231464
+   "calls": 166292162,
+   "puts": 118119919,
+   "shares": 54758750
   },
   "source": "13F",
   "status": "dual"
  },
  "CBRS": {
   "jane": {
-   "calls": 1098900400,
-   "puts": 638424800,
-   "shares": 55276962
+   "calls": 477061310,
+   "puts": 842718305,
+   "shares": 19962708
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.7B (C $1.1B/P $638M) \u00b7 SIG $1.0B (C $463M/P $543M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.3B (C $477M/P $843M) \u00b7 SIG $863M (C $531M/P $333M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 462774000,
-   "puts": 543085400,
-   "shares": 32402578
+   "calls": 530782670,
+   "puts": 332578565,
+   "shares": 65146920
   },
   "source": "13F",
   "status": "dual"
  },
- "AGLT": {
-  "notes": "No 13F coverage yet (post-quarter listing/foreign) — human baseline. No MM book assumed.",
-  "pillars": [],
-  "source": "baseline",
-  "status": "none"
- },
  "COHR": {
   "jane": {
-   "calls": 636201216,
-   "puts": 998285229,
-   "shares": 153651194
+   "calls": 453070502,
+   "puts": 940850890,
+   "shares": 150982535
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.6B (C $636M/P $998M) \u00b7 SIG $1.9B (C $877M/P $1.0B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.4B (C $453M/P $941M) \u00b7 SIG $2.0B (C $775M/P $1.2B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 876512340,
-   "puts": 1021164489,
-   "shares": 125034367
+   "calls": 774726958,
+   "puts": 1191821210,
+   "shares": 220996635
   },
   "source": "13F",
   "status": "dual"
  },
  "FN": {
   "jane": {
-   "calls": 85211328,
-   "puts": 183069456,
-   "shares": 264721132
+   "calls": 105515949,
+   "puts": 155494955,
+   "shares": 129479992
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $268M (C $85M/P $183M) \u00b7 SIG $183M (C $77M/P $106M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $261M (C $106M/P $155M) \u00b7 SIG $225M (C $154M/P $71M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 77004960,
-   "puts": 106401744,
-   "shares": 139637534
+   "calls": 153543313,
+   "puts": 71489495,
+   "shares": 37856764
   },
   "source": "13F",
   "status": "dual"
  },
  "GOOGL": {
   "jane": {
-   "calls": 9048715611,
-   "puts": 6304149748,
-   "shares": 392361169
+   "calls": 8347931328,
+   "puts": 6238996192,
+   "shares": 867023450
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $15.4B (C $9.0B/P $6.3B) \u00b7 SIG $16.7B (C $10.6B/P $6.0B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $14.6B (C $8.3B/P $6.2B) \u00b7 SIG $17.4B (C $11.2B/P $6.2B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 10632722399,
-   "puts": 6029725325,
-   "shares": 1435512406
+   "calls": 11231872256,
+   "puts": 6208992416,
+   "shares": 1673748601
   },
   "source": "13F",
   "status": "dual"
  },
  "INTC": {
   "jane": {
-   "calls": 5111128224,
-   "puts": 5819764437,
-   "shares": 1021105812
+   "calls": 8860470080,
+   "puts": 9267328400,
+   "shares": 77088109
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $10.9B (C $5.1B/P $5.8B) \u00b7 SIG $14.0B (C $6.9B/P $7.2B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $18.1B (C $8.9B/P $9.3B) \u00b7 SIG $12.8B (C $6.4B/P $6.4B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 6870927003,
-   "puts": 7153761531,
-   "shares": 1038185214
+   "calls": 6371516712,
+   "puts": 6415581007,
+   "shares": 984089884
   },
   "source": "13F",
   "status": "dual"
  },
  "IONQ": {
   "jane": {
-   "calls": 294474540,
-   "puts": 132723920,
-   "shares": 109543197
+   "calls": 211460639,
+   "puts": 158060387,
+   "shares": 53918238
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $427M (C $294M/P $133M) \u00b7 SIG $838M (C $476M/P $363M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $370M (C $211M/P $158M) \u00b7 SIG $798M (C $448M/P $351M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 475585170,
-   "puts": 362769838,
-   "shares": 56033035
+   "calls": 447749196,
+   "puts": 350502804,
+   "shares": 23366941
   },
   "source": "13F",
   "status": "dual"
  },
  "LAC": {
   "jane": {
-   "calls": 1431045,
-   "puts": 2097095,
-   "shares": 412955
+   "calls": 1948304,
+   "puts": 1184289,
+   "shares": 55848
   },
-  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $4M (C $1M/P $2M) \u00b7 SIG $13M (C $5M/P $8M) (13F).",
+  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $3M (C $2M/P $1M) \u00b7 SIG $4M (C $1M/P $3M) (13F).",
   "pillars": [],
   "sig": {
-   "calls": 4968040,
-   "puts": 8351420,
-   "shares": 9844997
+   "calls": 763226,
+   "puts": 2757292,
+   "shares": 6969077
   },
   "source": "13F",
   "status": "none"
  },
  "LITE": {
   "jane": {
-   "calls": 1827753606,
-   "puts": 2654065386,
-   "shares": 251270000
+   "calls": 2044308048,
+   "puts": 3593467748,
+   "shares": 89149042
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.5B (C $1.8B/P $2.7B) \u00b7 SIG $6.3B (C $3.4B/P $2.9B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $5.6B (C $2.0B/P $3.6B) \u00b7 SIG $7.8B (C $3.7B/P $4.0B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 3361021020,
-   "puts": 2936109708,
-   "shares": 218320496
+   "calls": 3716040760,
+   "puts": 4049959948,
+   "shares": 38265701
   },
   "source": "13F",
   "status": "dual"
  },
  "LLY": {
   "jane": {
-   "calls": 2536674507,
-   "puts": 3018245652,
-   "shares": 549720358
+   "calls": 2381964888,
+   "puts": 2496284392,
+   "shares": 431155778
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $5.6B (C $2.5B/P $3.0B) \u00b7 SIG $8.4B (C $4.5B/P $3.9B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.9B (C $2.4B/P $2.5B) \u00b7 SIG $7.5B (C $3.6B/P $3.9B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 4521251385,
-   "puts": 3853408761,
-   "shares": 354415973
+   "calls": 3600485836,
+   "puts": 3916600092,
+   "shares": 84370803
   },
   "source": "13F",
   "status": "dual"
  },
  "LRCX": {
   "jane": {
-   "calls": 1423272385,
-   "puts": 2652716261,
-   "shares": 484723805
+   "calls": 978302780,
+   "puts": 1619390045,
+   "shares": 50581999
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $4.1B (C $1.4B/P $2.7B) \u00b7 SIG $5.8B (C $2.4B/P $3.4B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $2.6B (C $978M/P $1.6B) \u00b7 SIG $3.3B (C $1.8B/P $1.5B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 2350598585,
-   "puts": 3410957095,
-   "shares": 582180155
+   "calls": 1751253959,
+   "puts": 1503360313,
+   "shares": 205167964
   },
   "source": "13F",
   "status": "dual"
  },
  "MRVL": {
   "jane": {
-   "calls": 3205862391,
-   "puts": 5425530148,
-   "shares": 365995697
+   "calls": 3377449272,
+   "puts": 6790778262,
+   "shares": 55802209
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $8.6B (C $3.2B/P $5.4B) \u00b7 SIG $9.1B (C $5.2B/P $3.9B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $10.2B (C $3.4B/P $6.8B) \u00b7 SIG $6.0B (C $3.2B/P $2.8B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 5151590504,
-   "puts": 3937122763,
-   "shares": 598922442
+   "calls": 3214299597,
+   "puts": 2827231947,
+   "shares": 151235654
   },
   "source": "13F",
   "status": "dual"
  },
  "MU": {
   "jane": {
-   "calls": 18910848499,
-   "puts": 42040280661,
-   "shares": 806848710
+   "calls": 19267094323,
+   "puts": 32416409828,
+   "shares": 1335210179
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $61.0B (C $18.9B/P $42.0B) \u00b7 SIG $70.8B (C $37.4B/P $33.4B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $51.7B (C $19.3B/P $32.4B) \u00b7 SIG $64.7B (C $35.4B/P $29.4B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 37372216472,
-   "puts": 33395687422,
-   "shares": 3284950048
+   "calls": 35372090078,
+   "puts": 29352514402,
+   "shares": 1734311157
   },
   "source": "13F",
   "status": "dual"
  },
  "NBIS": {
   "jane": {
-   "calls": 1810984775,
-   "puts": 1815458729,
-   "shares": 12927241
+   "calls": 1811346108,
+   "puts": 1920275492,
+   "shares": 11446077
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $3.6B (C $1.8B/P $1.8B) \u00b7 SIG $5.2B (C $2.7B/P $2.5B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $3.7B (C $1.8B/P $1.9B) \u00b7 SIG $4.9B (C $2.5B/P $2.4B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 2729443344,
-   "puts": 2512567043,
-   "shares": 99738795
+   "calls": 2487991476,
+   "puts": 2387317892,
+   "shares": 115818731
   },
   "source": "13F",
   "status": "dual"
  },
  "NVAX": {
   "jane": {
-   "calls": 2700714,
-   "puts": 1170906,
-   "shares": 185225
+   "calls": 4422371,
+   "puts": 1240988,
+   "shares": 563060
   },
-  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $4M (C $3M/P $1M) \u00b7 SIG $27M (C $19M/P $9M) (13F).",
+  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $6M (C $4M/P $1M) \u00b7 SIG $37M (C $26M/P $11M) (13F).",
   "pillars": [],
   "sig": {
-   "calls": 18572472,
-   "puts": 8604228,
-   "shares": 4767302
+   "calls": 26284515,
+   "puts": 10715953,
+   "shares": 4442824
   },
   "source": "13F",
   "status": "none"
  },
  "NVDA": {
   "jane": {
-   "calls": 19404788227,
-   "puts": 17698840896,
-   "shares": 2362184506
+   "calls": 17073369068,
+   "puts": 23980813520,
+   "shares": 5441553621
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $37.1B (C $19.4B/P $17.7B) \u00b7 SIG $33.9B (C $22.1B/P $11.8B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $41.1B (C $17.1B/P $24.0B) \u00b7 SIG $39.7B (C $25.8B/P $13.9B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 22103622156,
-   "puts": 11812053033,
-   "shares": 4164972194
+   "calls": 25822355650,
+   "puts": 13891099310,
+   "shares": 4114075687
   },
   "source": "13F",
   "status": "dual"
  },
  "ORCL": {
   "jane": {
-   "calls": 2132580945,
-   "puts": 2954169555,
-   "shares": 919572379
+   "calls": 2487999570,
+   "puts": 4354345930,
+   "shares": 1272817133
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $5.1B (C $2.1B/P $3.0B) \u00b7 SIG $5.5B (C $2.7B/P $2.8B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $6.8B (C $2.5B/P $4.4B) \u00b7 SIG $7.4B (C $3.7B/P $3.7B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 2704067325,
-   "puts": 2812103985,
-   "shares": 773168051
+   "calls": 3694935220,
+   "puts": 3740656120,
+   "shares": 1093920176
   },
   "source": "13F",
   "status": "dual"
  },
  "PH": {
   "jane": {
-   "calls": 72380880,
-   "puts": 61132500,
-   "shares": 8382489
+   "calls": 68981324,
+   "puts": 23789958,
+   "shares": 46289144
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $134M (C $72M/P $61M) \u00b7 SIG $225M (C $138M/P $87M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $93M (C $69M/P $24M) \u00b7 SIG $214M (C $111M/P $103M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 137817108,
-   "puts": 87150492,
-   "shares": 22524147
+   "calls": 111115346,
+   "puts": 102612108,
+   "shares": 47740427
   },
   "source": "13F",
   "status": "dual"
  },
  "QCOM": {
   "jane": {
-   "calls": 802432096,
-   "puts": 1278377220,
-   "shares": 552259698
+   "calls": 1117656516,
+   "puts": 1619754444,
+   "shares": 16680833
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $2.1B (C $802M/P $1.3B) \u00b7 SIG $3.6B (C $2.0B/P $1.6B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $2.7B (C $1.1B/P $1.6B) \u00b7 SIG $2.9B (C $1.4B/P $1.4B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 2007521602,
-   "puts": 1564136476,
-   "shares": 495014898
+   "calls": 1411623608,
+   "puts": 1442873600,
+   "shares": 280190962
   },
   "source": "13F",
   "status": "dual"
  },
  "RGTI": {
   "jane": {
-   "calls": 91576800,
-   "puts": 72030756,
-   "shares": 18624558
+   "calls": 101179868,
+   "puts": 34779104,
+   "shares": 7956979
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $164M (C $92M/P $72M) \u00b7 SIG $269M (C $132M/P $137M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $136M (C $101M/P $35M) \u00b7 SIG $181M (C $101M/P $80M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 131899572,
-   "puts": 137481120,
-   "shares": 25845678
+   "calls": 101425412,
+   "puts": 79502740,
+   "shares": 8470575
   },
   "source": "13F",
   "status": "dual"
  },
  "RRX": {
   "jane": {
-   "calls": 4906714,
-   "puts": 15887273,
-   "shares": 966575
+   "calls": 30215428,
+   "puts": 38126038,
+   "shares": 1366054
   },
-  "notes": "No material MM options book \u2014 cleaner, unpinned flow (equity inventory only). Options notional JS $21M (C $5M/P $16M) \u00b7 SIG $34M (C $12M/P $22M) (13F).",
-  "pillars": [],
+  "notes": "Jane Street-only options book \u2014 single-engine pinning. Options notional JS $68M (C $30M/P $38M) \u00b7 SIG $40M (C $12M/P $28M) (13F).",
+  "pillars": [
+   "JANE"
+  ],
   "sig": {
-   "calls": 11576034,
-   "puts": 22366041,
-   "shares": 10796438
+   "calls": 11772849,
+   "puts": 27795712,
+   "shares": 14354035
   },
   "source": "13F",
-  "status": "none"
+  "status": "jane_only"
  },
  "SKHY": {
   "notes": "No 13F coverage yet (post-quarter listing/foreign) \u2014 human baseline. Korean-native (KRX:000660); US OTC ADR, no exchange-cleared US options book.",
@@ -498,38 +510,38 @@
  },
  "SNDK": {
   "jane": {
-   "calls": 8076971079,
-   "puts": 14633269260,
-   "shares": 2632513225
+   "calls": 8953647929,
+   "puts": 15758008001,
+   "shares": 636857157
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $22.7B (C $8.1B/P $14.6B) \u00b7 SIG $39.6B (C $14.6B/P $25.0B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $24.7B (C $9.0B/P $15.8B) \u00b7 SIG $29.2B (C $11.8B/P $17.4B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 14629860939,
-   "puts": 25003071945,
-   "shares": 731624923
+   "calls": 11803065782,
+   "puts": 17443267195,
+   "shares": 615407792
   },
   "source": "13F",
   "status": "dual"
  },
  "SNPS": {
   "jane": {
-   "calls": 82924413,
-   "puts": 211794036,
-   "shares": 360905869
+   "calls": 167930334,
+   "puts": 367611288,
+   "shares": 271616116
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $295M (C $83M/P $212M) \u00b7 SIG $678M (C $352M/P $325M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $536M (C $168M/P $368M) \u00b7 SIG $892M (C $486M/P $406M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 352484514,
-   "puts": 325051209,
-   "shares": 85336314
+   "calls": 486349908,
+   "puts": 405972996,
+   "shares": 78982059
   },
   "source": "13F",
   "status": "dual"
@@ -545,105 +557,105 @@
  },
  "TLN": {
   "jane": {
-   "calls": 240124074,
-   "puts": 455540230,
-   "shares": 175239083
+   "calls": 334077996,
+   "puts": 473944233,
+   "shares": 96044609
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $696M (C $240M/P $456M) \u00b7 SIG $852M (C $504M/P $347M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $808M (C $334M/P $474M) \u00b7 SIG $757M (C $464M/P $293M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 504302824,
-   "puts": 347217336,
-   "shares": 52284721
+   "calls": 464063229,
+   "puts": 292990530,
+   "shares": 45235924
   },
   "source": "13F",
   "status": "dual"
  },
  "TSLA": {
   "jane": {
-   "calls": 12805755840,
-   "puts": 14374089120,
-   "shares": 218483615
+   "calls": 11639577531,
+   "puts": 11802257916,
+   "shares": 1337342401
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $27.2B (C $12.8B/P $14.4B) \u00b7 SIG $32.4B (C $19.3B/P $13.2B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $23.4B (C $11.6B/P $11.8B) \u00b7 SIG $24.5B (C $14.4B/P $10.1B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 19252544400,
-   "puts": 13177986840,
-   "shares": 1503868759
+   "calls": 14448714744,
+   "puts": 10088703021,
+   "shares": 1605050804
   },
   "source": "13F",
   "status": "dual"
  },
  "TSM": {
   "jane": {
-   "calls": 2999330628,
-   "puts": 6731635692,
-   "shares": 287830007
+   "calls": 4119623795,
+   "puts": 7222993127,
+   "shares": 348455714
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $9.7B (C $3.0B/P $6.7B) \u00b7 SIG $16.3B (C $8.2B/P $8.0B) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $11.3B (C $4.1B/P $7.2B) \u00b7 SIG $12.9B (C $7.2B/P $5.7B) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 8237509416,
-   "puts": 8043807024,
-   "shares": 2356978443
+   "calls": 7236678827,
+   "puts": 5697904338,
+   "shares": 1638447898
   },
   "source": "13F",
   "status": "dual"
  },
  "UAMY": {
   "jane": {
-   "calls": 16591278,
-   "puts": 7060350,
+   "calls": 3214236,
+   "puts": 1919451,
    "shares": 0
   },
-  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $24M (C $17M/P $7M) \u00b7 SIG $29M (C $21M/P $8M) (13F).",
+  "notes": "No material MM options book \u2014 cleaner, unpinned flow (token option books, < $50M each). Options notional JS $5M (C $3M/P $2M) \u00b7 SIG $16M (C $11M/P $5M) (13F).",
   "pillars": [],
   "sig": {
-   "calls": 20757066,
-   "puts": 7802322,
-   "shares": 4793241
+   "calls": 10736916,
+   "puts": 5441016,
+   "shares": 4091412
   },
   "source": "13F",
   "status": "none"
  },
  "VST": {
   "jane": {
-   "calls": 397399876,
-   "puts": 1279493717,
-   "shares": 140966867
+   "calls": 403276415,
+   "puts": 1031343910,
+   "shares": 206365627
   },
-  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.7B (C $397M/P $1.3B) \u00b7 SIG $1.3B (C $816M/P $509M) (13F).",
+  "notes": "Dual options book \u2014 gamma-pinning / OpEx max-pain prone. Options notional JS $1.4B (C $403M/P $1.0B) \u00b7 SIG $1.2B (C $562M/P $630M) (13F).",
   "pillars": [
    "JANE",
    "SIG"
   ],
   "sig": {
-   "calls": 816119624,
-   "puts": 509027807,
-   "shares": 160463287
+   "calls": 562129885,
+   "puts": 629603180,
+   "shares": 253233626
   },
   "source": "13F",
   "status": "dual"
  },
  "_asOf": {
   "jane": {
-   "filed": "2026-08-14",
-   "period": "2026-06-30"
+   "filed": "2026-11-12",
+   "period": "2026-09-30"
   },
   "sig": {
-   "filed": "2026-08-14",
-   "period": "2026-06-30"
+   "filed": "2026-11-16",
+   "period": "2026-09-30"
   }
  },
- "_refreshedAt": "2026-11-02T16:27:04+00:00"
+ "_refreshedAt": "2026-11-17T00:00:47+00:00"
 }
