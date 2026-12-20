@@ -16,13 +16,14 @@ permissions:
 
 concurrency:
   group: pages-deploy
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deploy_retry_1.outputs.page_url || steps.deploy_retry_2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,5 +37,43 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - id: deployment
+
+      - name: Deploy to GitHub Pages (attempt 1)
+        id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 1
+        if: steps.deployment.outcome == 'failure'
+        run: |
+          echo "::warning::Pages deploy attempt 1 failed; retrying in 30s..."
+          sleep 30
+
+      - name: Deploy to GitHub Pages (attempt 2)
+        id: deploy_retry_1
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 2
+        if: steps.deployment.outcome == 'failure' && steps.deploy_retry_1.outcome == 'failure'
+        run: |
+          echo "::warning::Pages deploy attempt 2 failed; retrying in 60s..."
+          sleep 60
+
+      - name: Deploy to GitHub Pages (attempt 3)
+        id: deploy_retry_2
+        if: steps.deployment.outcome == 'failure' && steps.deploy_retry_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Post-deploy smoke test
+        run: |
+          for i in 1 2 3 4 5; do
+            if curl -fsSL --max-time 15 https://nanolaos.com/ > /dev/null; then
+              echo "Site responded OK on attempt $i"
+              exit 0
+            fi
+            echo "Smoke test attempt $i failed; waiting 10s..."
+            sleep 10
+          done
+          echo "::warning::Post-deploy smoke test did not confirm HTTP 200 within 5 attempts."
